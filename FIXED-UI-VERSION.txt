@@ -1,0 +1,8 @@
+UI Fix Revision 3 - Payment header and quantity layout
+Date: 2026-06-28
+
+Changes:
+- Increased the reusable page header height so Payment and other titles are fully visible at 125%/150% Windows scaling.
+- Added extra title-label height and padding to prevent serif text clipping.
+- Moved the Product Details quantity selector below the full-width product name, category, and price.
+- Increased cart item card height and text space so long item names do not collide with quantity controls.

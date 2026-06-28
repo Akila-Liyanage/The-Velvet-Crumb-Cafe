@@ -1,0 +1,45 @@
+THE VELVET CRUMB & CAFE — FIXED UI VERSION
+============================================
+
+1. ZIP file eka Extract karanna.
+2. VelvetCrumbCafe.sln double-click karanna.
+3. Visual Studio 2022 eken open karanna.
+4. .NET 8 SDK saha ".NET desktop development" workload thiyenna ona.
+5. F5 press karanna.
+
+ME VERSION EKE FIX KARALA THIYENA DEWAL
+---------------------------------------
+- Header / body / footer overlap fix kara atha.
+- Back button eka sticky header eke properly align kara atha.
+- Rounded buttons wala black rectangular corners fix kara atha.
+- Welcome screen headings crop wena eka fix kara atha.
+- Confirmation check icon stretch wena eka fix kara atha.
+- Payment saha confirmation page title overlap fix kara atha.
+- Hama page ekakama scroll position reset wenawa.
+- Bottom action buttons walata correct padding saha safe area denna atha.
+- Customer / payment content middle area witharak scroll wenawa.
+- Product images Resources\Products folder eke thiyenawa.
+
+PRODUCT IMAGE MARU KARANNA
+--------------------------
+Resources\Products folder eke images replace karanna.
+File names wenas karanna epa:
+- ChocolateIcingCake.jpg
+- VanillaCelebrationCake.jpg
+- GarlicBread.jpg
+- ButterCroissant.jpg
+- Cappuccino.jpg
+- IcedChocolate.jpg
+
+LOGO
+----
+Resources\Brand\VelvetCrumbLogo.png
+
+NOTE
+----
+Me project eka Visual Studio 2022 + VB.NET + .NET 8 Windows Forms walata hadala thiyenne.
+
+LATEST SMALL FIXES:
+- Payment title clip wena eka fix karala thiyenawa.
+- Product Details quantity (- 1 +) control eka product name ekata yata row ekakata move karala thiyenawa.
+- Cart item names walata extra height/space dala thiyenawa.
